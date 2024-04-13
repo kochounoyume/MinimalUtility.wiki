@@ -1,1 +1,1 @@
-- [Home](https://github.com/kochounoyume/MinimalUtility/wiki/home)
+- [Home](https://github.com/kochounoyume/MinimalUtility/wiki)
