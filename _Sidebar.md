@@ -1,2 +1,2 @@
 - MinimalUtility
-	- EmptyGraphic
+	- [EmptyGraphic](https://github.com/kochounoyume/MinimalUtility/wiki/EmptyGraphic)
