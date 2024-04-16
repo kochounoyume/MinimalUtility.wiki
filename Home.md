@@ -1,4 +1,4 @@
-MinimalUtility`ウィキへようこそ！
+`MinimalUtility` ウィキへようこそ！
 
 この wiki では、`MinimalUtility` の API 情報とコンポーネントの利用法を説明します。
 
