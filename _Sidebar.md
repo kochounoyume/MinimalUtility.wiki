@@ -5,3 +5,5 @@
 	- MinimalUtility.SourceGenerator
 	- Classes
 		- [EmptyGraphic](https://github.com/kochounoyume/MinimalUtility/wiki/EmptyGraphic)
+- VContainer.Unity
+	- Classes
