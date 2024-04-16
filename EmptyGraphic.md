@@ -4,6 +4,8 @@ class in MinimalUtility / Inherits from [UnityEngine.Graphic](https://docs.unity
 
 空処理のGraphicクラスです。
 
+EmptyGraphicクラスは利用者から呼び出されることを想定したクラスではなく、基本的にUnity上でのアタッチが主な利用法です。
+
 単にGraphicを継承したクラスが必要なときに便利です。
 
 もちろん、何か必要な機能があるのであれば、Graphicを継承した各コンポーネント（Image, Text, TextMeshPro）を使うべきです。
