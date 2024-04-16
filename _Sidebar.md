@@ -1,1 +1,2 @@
-- [Home](https://github.com/kochounoyume/MinimalUtility/wiki)
+- MinimalUtility
+	- EmptyGraphic
