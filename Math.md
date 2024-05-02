@@ -24,6 +24,59 @@ public const float PI = 3.1415927f;
 
 
 
+### Infinity
+
+#### Declaration
+
+```cs
+public const float Infinity = float.PositiveInfinity;
+```
+
+#### Description
+
+無限大（読み取り専用）
+
+
+
+### NegativeInfinity
+
+#### Declaration
+
+```cs
+public const float NegativeInfinity = float.NegativeInfinity;
+```
+
+#### Description
+
+負の無限大（読み取り専用）
+
+
+### Deg2Rad
+
+#### Declaration
+
+```cs
+public const float Deg2Rad = 0.017453292f;
+```
+
+#### Description
+
+度からラジアンに変換する定数（読み取り専用）
+
+
+### Rad2Deg
+
+#### Declaration
+
+```cs
+public const float Rad2Deg = 57.29578f;
+```
+
+#### Description
+
+ラジアンから度に変換する定数（読み取り専用）
+
+
 
 
 ## Public Methods
