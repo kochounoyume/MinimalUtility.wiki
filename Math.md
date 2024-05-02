@@ -1,5 +1,3 @@
-# 記述途中
-
 class in MinimalUtility / Inherits from: [UnityEngine.Math](https://docs.unity3d.com/ja/2021.1/ScriptReference/Mathf.html) / Implemented in: MinimalUtility.Runtime
 
 # Description
