@@ -10,6 +10,8 @@ class in MinimalUtility / Inherits from: [UnityEngine.Math](https://docs.unity3d
 
 ## Public Field
 
+***
+
 ### PI
 
 #### Declaration
@@ -20,9 +22,12 @@ public const float PI = 3.1415927f;
 
 #### Description
 
+
 円周率（読み取り専用）
 
 
+
+***
 
 ### Infinity
 
@@ -38,6 +43,8 @@ public const float Infinity = float.PositiveInfinity;
 
 
 
+***
+
 ### NegativeInfinity
 
 #### Declaration
@@ -51,6 +58,8 @@ public const float NegativeInfinity = float.NegativeInfinity;
 負の無限大（読み取り専用）
 
 
+***
+
 ### Deg2Rad
 
 #### Declaration
@@ -63,6 +72,8 @@ public const float Deg2Rad = 0.017453292f;
 
 度からラジアンに変換する定数（読み取り専用）
 
+
+***
 
 ### Rad2Deg
 
