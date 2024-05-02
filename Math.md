@@ -88,7 +88,7 @@ public const float Rad2Deg = 57.29578f;
 
 ***
 
-## Public ??????
+## Public Properties
 
 ### Epsilon
 
